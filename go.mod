@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/a-h/templ v0.3.1100
-	github.com/yuin/goldmark v1.8.7
+	github.com/yuin/goldmark v1.8.8
 	modernc.org/sqlite v1.62.0
 )
 
